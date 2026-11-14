@@ -43,8 +43,3 @@
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
 ---
-
-<p align="center"><b>Contagem de Visitantes</b></p> 
-<br>
-<p align="center"><img src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2FErosMachado&s=60&c=0d38ba&bg=00000000&no=6&ff=digii&tb=&ta=" alt="visits"></p> 
-<br>
