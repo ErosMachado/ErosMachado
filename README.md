@@ -52,7 +52,7 @@ Undergraduate student in **Mechatronics Engineering (5th semester)** at **Escola
 
 * **Electrical Impedance Tomography (LSI/USP)** — Biomedical image acquisition system focused on signal processing, experimental data analysis, and validation *(PUB Scholarship, 2026–2027)*.
 * **Engineering Education (EP-USP)** — Online learning recovery modules in Mathematics and Physics for incoming engineering students *(Poli Board Scholarship, 2025–2026)*.
-  * 📄 Published paper: [`10.37702/2175-957X.COBENGE.2026.258`](https://doi.org/10.37702/2175-957X.COBENGE.2026.258](https://abenge.org.br/publicacao/2026/?id=258 )
+  * 📄 Published paper: [`10.37702/2175-957X.COBENGE.2026.258`](https://abenge.org.br/publicacao/2026/?id=258)
 
 ---
 
