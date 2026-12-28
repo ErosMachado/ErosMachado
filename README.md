@@ -2,13 +2,6 @@
 
 Undergraduate student in **Mechatronics Engineering (5th semester)** at **Escola Politécnica da USP (EP-USP)**, with technical degrees in **Systems Development (ETESP)** and **Electronics (IFSP)**. 
 
-I'm focused on **Data Science, Mathematical Modeling, Signal Processing, and Embedded Systems**, combining quantitative foundations with strategic thinking.
-
-* 📊 **Studying:** Data Mining, Statistical Modeling (Linear/Logistic Regression, Hypothesis Testing, MLE, Method of Moments) & Machine Learning
-* 🔬 **Research:** Undergraduate Researcher at **LSI/USP** (Electrical Impedance Tomography) & **Engineering Education (EP-USP)**
-* ♟️ **Leadership:** Sports Director of the **Poli-USP Chess Team**
-* 🏅 **Awards:** 2× Gold in OBA, OBMEP medalist & honorable mention, Kangaroo Math medalist, OBF honorable mention
-
 ---
 
 ## 🛠️ Languages, Tools & Technologies
@@ -32,8 +25,6 @@ I'm focused on **Data Science, Mathematical Modeling, Signal Processing, and Emb
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS_(Learning)-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
-> *Currently exploring:* Machine Learning, Data Mining, Power BI, and Cloud AWS (Athena, QuickSight).
 
 ---
 
@@ -68,4 +59,3 @@ I'm focused on **Data Science, Mathematical Modeling, Signal Processing, and Emb
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/erosmachado/)
-[![Email](https://img.shields.io/badge/Email-eros.machado%40usp.br-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eros.machado@usp.br)
